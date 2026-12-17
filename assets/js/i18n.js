@@ -187,6 +187,22 @@
     "shots.utn.editor": "Editor",
     "shots.utn.portal": "Portal",
 
+    "shots.real.title": "Real screenshots",
+    "shots.real.note": "System screenshots. Click to enlarge.",
+    "shots.real.enlarge": "Enlarge",
+    "shots.real.prev": "Previous screenshot",
+    "shots.real.next": "Next screenshot",
+    "shots.real.close": "Close",
+    "shots.real.sep.1": "Invoice entry and status review",
+    "shots.real.sep.2": "Approve or reject invoices",
+    "shots.real.sep.3": "Fund categories",
+    "shots.real.sre.1": "Booking calendar",
+    "shots.real.sre.2": "Approval inbox",
+    "shots.real.sre.3": "Module audit",
+    "shots.real.utn.1": "Public news",
+    "shots.real.utn.2": "Admin panel",
+    "shots.real.utn.3": "News editor",
+
     "footer.top": "Back to top"
   };
 
@@ -207,6 +223,12 @@
     originals.set(node, node.textContent);
   });
 
+  var labelNodes = Array.prototype.slice.call(document.querySelectorAll("[data-i18n-label]"));
+  var labelOriginals = new Map();
+  labelNodes.forEach(function (node) {
+    labelOriginals.set(node, node.getAttribute("aria-label"));
+  });
+
   var metaDescription = document.querySelector('meta[name="description"]');
   var buttons = Array.prototype.slice.call(document.querySelectorAll(".lang__btn"));
 
@@ -220,6 +242,16 @@
         node.textContent = EN[key];
       } else if (original !== undefined) {
         node.textContent = original;
+      }
+    });
+
+    labelNodes.forEach(function (node) {
+      var key = node.getAttribute("data-i18n-label");
+      var original = labelOriginals.get(node);
+      if (isEn && Object.prototype.hasOwnProperty.call(EN, key)) {
+        node.setAttribute("aria-label", EN[key]);
+      } else if (original !== null) {
+        node.setAttribute("aria-label", original);
       }
     });
 

@@ -198,7 +198,7 @@
             </button>
           </h3>
           <div class="project__panel" id="sep-panel">
-            <div class="project__body">
+            <div class="project__body project__body--stack">
               <div class="project__text">
                 <p class="project__lead" data-i18n="p.sep.lead">Las facturas llegaban por Mesa de Entrada o por WhatsApp y la ejecución presupuestaria vivía en planillas. Lo convertimos en un registro único, con permisos por secretaría y trazabilidad de cada factura.</p>
 
@@ -309,7 +309,9 @@
                               <tr><td>18/11</td><td>Insumos Sur</td><td>0001-000125</td><td>$860.000</td><td><span class="m-chip m-chip--wait">En proceso</span></td></tr>
                               <tr><td>17/11</td><td>Office Total</td><td>0001-000123</td><td>$2.310.000</td><td><span class="m-chip m-chip--muted">Pagada</span></td></tr>
                               <tr><td>15/11</td><td>Servicios RQ</td><td>0001-000122</td><td>$390.000</td><td><span class="m-chip m-chip--bad">Denegada</span></td></tr>
-                            </tbody>
+                                                          <tr><td>14/11</td><td>Transporte Norte</td><td>0001-000121</td><td>$540.000</td><td><span class="m-chip m-chip--ok">Aceptada</span></td></tr>
+                              <tr><td>13/11</td><td>Librería Central</td><td>0001-000120</td><td>$275.000</td><td><span class="m-chip m-chip--wait">En proceso</span></td></tr>
+</tbody>
                             <tfoot><tr><td colspan="3">Total general</td><td>$4.800.000</td><td></td></tr></tfoot>
                           </table>
                           <div class="m-foot"><span>Total Universidad $3,6M</span><span>Total Fundación $1,2M</span><span>12 facturas</span></div>
@@ -347,7 +349,9 @@
                               <tr><td>12/11</td><td>Convenio municipio</td><td>Convenios</td><td>$8.500.000</td></tr>
                               <tr><td>18/11</td><td>Cursos y capacitaciones</td><td>Recursos propios</td><td>$3.200.000</td></tr>
                               <tr><td>20/11</td><td>Alquiler de auditorio</td><td>Servicios</td><td>$1.450.000</td></tr>
-                            </tbody>
+                                                          <tr><td>22/11</td><td>Aportes nacionales</td><td>Transferencias</td><td>$6.800.000</td></tr>
+                              <tr><td>24/11</td><td>Venta de servicios</td><td>Recursos propios</td><td>$980.000</td></tr>
+</tbody>
                             <tfoot><tr><td colspan="3">Total ingresos</td><td>$25.150.000</td></tr></tfoot>
                           </table>
                           <div class="m-foot"><span>5 ingresos cargados</span><span>Usuario: L. Zacarias</span><span>Ciclo 2026</span></div>
@@ -385,7 +389,8 @@
                               <tr><td>Funcionamiento</td><td>$3.200.000</td><td>$1.100.000</td><td>18/11</td></tr>
                               <tr><td>Servicios</td><td>$2.400.000</td><td>$800.000</td><td>18/11</td></tr>
                               <tr><td>Mantenimiento</td><td>$1.800.000</td><td>$600.000</td><td>18/11</td></tr>
-                            </tbody>
+                                                          <tr><td>Equipamiento</td><td>$1.200.000</td><td>$400.000</td><td>18/11</td></tr>
+</tbody>
                           </table>
                           <div class="m-foot"><span>4 categorías de fondos</span><span>Moneda ARS + USD</span><span>Ciclo 2026</span></div>
                         </div>
@@ -417,6 +422,41 @@
                 </div>
                 <figcaption data-i18n="mock.note">Interfaz recreada para el portfolio, con datos ficticios. El sistema real está en español.</figcaption>
 </figure>
+              <div class="real-shots" data-real-shots>
+                <div class="real-shots__head">
+                  <div>
+                    <h4 data-i18n="shots.real.title">Capturas reales</h4>
+                    <p data-i18n="shots.real.note">Capturas del sistema. Hacé clic para ampliar.</p>
+                  </div>
+                </div>
+                <div class="real-shots__frame">
+                  <div class="real-shots__track">
+                  <button class="real-shot is-active" type="button" tabindex="0">
+                    <img src="assets/img/shots/sep-01.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.sep.1">Carga de facturas y revisión de estados</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  <button class="real-shot" type="button" tabindex="-1">
+                    <img src="assets/img/shots/sep-02.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.sep.2">Aprobar o rechazar facturas</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  <button class="real-shot" type="button" tabindex="-1">
+                    <img src="assets/img/shots/sep-03.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.sep.3">Categorías de fondos</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  </div>
+                  <button class="real-shots__nav real-shots__nav--prev" type="button" data-i18n-label="shots.real.prev" aria-label="Captura anterior">
+                    <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 5 7.5 10l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <button class="real-shots__nav real-shots__nav--next" type="button" data-i18n-label="shots.real.next" aria-label="Captura siguiente">
+                    <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <span class="real-shots__counter" aria-hidden="true">01 / 03</span>
+                </div>
+                <div class="real-shots__dots" role="group" data-i18n-label="shots.real.title" aria-label="Capturas reales"></div>
+              </div>
             </div>
           </div>
         </article>
@@ -436,7 +476,7 @@
             </button>
           </h3>
           <div class="project__panel" id="sacq-panel" hidden>
-            <div class="project__body">
+            <div class="project__body project__body--stack">
               <div class="project__text">
                 <p class="project__lead" data-i18n="p.sacq.lead">Una elección de decano y vicedecano se define en un día. El sistema tenía que acreditar consejeros, registrar entradas y salidas y mostrar el quórum en vivo sin margen para errores.</p>
 
@@ -530,7 +570,7 @@
             </button>
           </h3>
           <div class="project__panel" id="sre-panel" hidden>
-            <div class="project__body">
+            <div class="project__body project__body--stack">
               <div class="project__text">
                 <p class="project__lead" data-i18n="p.sre.lead">Reservar un aula o un laboratorio dependía de un Excel compartido y correos cruzados. SRE separó dos necesidades que se pisaban: comunicar eventos y reservar espacios con reglas claras.</p>
 
@@ -596,7 +636,9 @@
                             <tr><td>Muestra de carreras</td><td>02/12</td><td>Difusión</td><td>General</td><td><span class="m-chip m-chip--ok">aprobado</span></td></tr>
                             <tr><td>Taller de robótica</td><td>05/12</td><td>Taller</td><td>Extensión</td><td><span class="m-chip m-chip--ok">aprobado</span></td></tr>
                             <tr><td>Concierto de fin de año</td><td>12/12</td><td>Cultural</td><td>Extensión</td><td><span class="m-chip m-chip--wait">pendiente</span></td></tr>
-                          </tbody>
+                                                      <tr><td>Jornada de puertas abiertas</td><td>15/12</td><td>Difusión</td><td>General</td><td><span class="m-chip m-chip--ok">aprobado</span></td></tr>
+                            <tr><td>Seminario de posgrado</td><td>18/12</td><td>Académica</td><td>Académica</td><td><span class="m-chip m-chip--wait">pendiente</span></td></tr>
+</tbody>
                         </table>
                         <div class="m-foot"><span>2 pendientes</span><span>2 aprobados</span><span>1 evento con archivos</span></div>
                       </div>
@@ -665,7 +707,9 @@
                             <tr><td>Aula 3</td><td>40</td><td><span class="m-chip m-chip--wait">requiere</span></td><td>Proyector + PC</td></tr>
                             <tr><td>Laboratorio de Redes</td><td>20</td><td><span class="m-chip m-chip--ok">automática</span></td><td>12 PC + switch</td></tr>
                             <tr><td>Auditorio</td><td>120</td><td><span class="m-chip m-chip--wait">requiere</span></td><td>Sonido + 4 micrófonos</td></tr>
-                          </tbody>
+                                                      <tr><td>Aula 2</td><td>35</td><td><span class="m-chip m-chip--ok">automática</span></td><td>Proyector</td></tr>
+                            <tr><td>Laboratorio de Química</td><td>24</td><td><span class="m-chip m-chip--wait">requiere</span></td><td>Mesadas + extracción</td></tr>
+</tbody>
                         </table>
                         <div class="m-foot"><span>3 espacios</span><span>17 recursos asignados</span><span>2 requieren aprobación</span></div>
                       </div>
@@ -687,7 +731,9 @@
                             <tr><td>24/11 08:55</td><td>Sistema</td><td><span class="m-chip m-chip--info">Automática</span></td><td>RES-2026-037</td><td>Sin aprobación</td></tr>
                             <tr><td>23/11 17:20</td><td>L. Zacarias</td><td><span class="m-chip m-chip--muted">Recursos</span></td><td>Lab. Redes</td><td>+2 micrófonos</td></tr>
                             <tr><td>23/11 16:04</td><td>M. Gómez</td><td><span class="m-chip m-chip--bad">Rechazo</span></td><td>Evento #11</td><td>Falta de espacio</td></tr>
-                          </tbody>
+                                                      <tr><td>23/11 15:40</td><td>M. Gómez</td><td><span class="m-chip m-chip--muted">Edición</span></td><td>RES-2026-036</td><td>Cambio de horario</td></tr>
+                            <tr><td>23/11 14:12</td><td>L. Zacarias</td><td><span class="m-chip m-chip--bad">Cancelación</span></td><td>RES-2026-035</td><td>Reserva cancelada</td></tr>
+</tbody>
                         </table>
                         <div class="m-foot"><span>Mostrando 1–4 de 18</span><span>‹ 1 2 3 ›</span></div>
                       </div>
@@ -696,6 +742,41 @@
                 </div>
                 <figcaption data-i18n="mock.note">Interfaz recreada para el portfolio, con datos ficticios. El sistema real está en español.</figcaption>
 </figure>
+              <div class="real-shots" data-real-shots>
+                <div class="real-shots__head">
+                  <div>
+                    <h4 data-i18n="shots.real.title">Capturas reales</h4>
+                    <p data-i18n="shots.real.note">Capturas del sistema. Hacé clic para ampliar.</p>
+                  </div>
+                </div>
+                <div class="real-shots__frame">
+                  <div class="real-shots__track">
+                  <button class="real-shot is-active" type="button" tabindex="0">
+                    <img src="assets/img/shots/sre-01.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.sre.1">Calendario de reservas</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  <button class="real-shot" type="button" tabindex="-1">
+                    <img src="assets/img/shots/sre-02.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.sre.2">Solicitudes de aprobación</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  <button class="real-shot" type="button" tabindex="-1">
+                    <img src="assets/img/shots/sre-03.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.sre.3">Auditoría del módulo</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  </div>
+                  <button class="real-shots__nav real-shots__nav--prev" type="button" data-i18n-label="shots.real.prev" aria-label="Captura anterior">
+                    <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 5 7.5 10l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <button class="real-shots__nav real-shots__nav--next" type="button" data-i18n-label="shots.real.next" aria-label="Captura siguiente">
+                    <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <span class="real-shots__counter" aria-hidden="true">01 / 03</span>
+                </div>
+                <div class="real-shots__dots" role="group" data-i18n-label="shots.real.title" aria-label="Capturas reales"></div>
+              </div>
             </div>
           </div>
         </article>
@@ -715,7 +796,7 @@
             </button>
           </h3>
           <div class="project__panel" id="acd-panel" hidden>
-            <div class="project__body">
+            <div class="project__body project__body--stack">
               <div class="project__text">
                 <p class="project__lead" data-i18n="p.acd.lead">El sorteo de temas de un concurso docente se hacía a mano y el acta dependía de los testigos. ACD lo hace reproducible: misma semilla, mismo resultado, acta verificable.</p>
 
@@ -804,7 +885,7 @@
             </button>
           </h3>
           <div class="project__panel" id="rag-panel" hidden>
-            <div class="project__body">
+            <div class="project__body project__body--stack">
               <div class="project__text">
                 <p class="project__lead" data-i18n="p.rag.lead">Un asistente que responde sobre carreras, trámites y calendario usando solo el corpus oficial, y cita la fuente de cada respuesta. Si no encuentra respaldo, no inventa.</p>
 
@@ -879,7 +960,7 @@
             </button>
           </h3>
           <div class="project__panel" id="portal-panel" hidden>
-            <div class="project__body">
+            <div class="project__body project__body--stack">
               <div class="project__text">
                 <p class="project__lead" data-i18n="p.portal.lead">El sitio público y el generador estático en Python fueron un entregable de otro integrante. Yo construí todo el backend del portal y las vistas EJS de Noticias, y tomé el HTML/CSS existente para integrarlo con Node.</p>
 
@@ -1107,6 +1188,41 @@
                 </div>
                 <figcaption data-i18n="mock.note">Interfaz recreada para el portfolio, con datos ficticios. El sistema real está en español.</figcaption>
               </figure>
+              <div class="real-shots" data-real-shots>
+                <div class="real-shots__head">
+                  <div>
+                    <h4 data-i18n="shots.real.title">Capturas reales</h4>
+                    <p data-i18n="shots.real.note">Capturas del sistema. Hacé clic para ampliar.</p>
+                  </div>
+                </div>
+                <div class="real-shots__frame">
+                  <div class="real-shots__track">
+                  <button class="real-shot is-active" type="button" tabindex="0">
+                    <img src="assets/img/shots/utn-01.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.utn.1">Noticias públicas</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  <button class="real-shot" type="button" tabindex="-1">
+                    <img src="assets/img/shots/utn-02.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.utn.2">Panel de administración</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  <button class="real-shot" type="button" tabindex="-1">
+                    <img src="assets/img/shots/utn-03.jpg" alt="" loading="lazy" draggable="false">
+                    <span class="real-shot__caption" data-i18n="shots.real.utn.3">Editor de noticias</span>
+                    <span class="real-shot__zoom" data-i18n="shots.real.enlarge">Ampliar</span>
+                  </button>
+                  </div>
+                  <button class="real-shots__nav real-shots__nav--prev" type="button" data-i18n-label="shots.real.prev" aria-label="Captura anterior">
+                    <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 5 7.5 10l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <button class="real-shots__nav real-shots__nav--next" type="button" data-i18n-label="shots.real.next" aria-label="Captura siguiente">
+                    <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <span class="real-shots__counter" aria-hidden="true">01 / 03</span>
+                </div>
+                <div class="real-shots__dots" role="group" data-i18n-label="shots.real.title" aria-label="Capturas reales"></div>
+              </div>
             </div>
           </div>
         </article>
@@ -1126,7 +1242,7 @@
             </button>
           </h3>
           <div class="project__panel" id="asistente-panel" hidden>
-            <div class="project__body">
+            <div class="project__body project__body--stack">
               <div class="project__text">
                 <p class="project__lead" data-i18n="p.bot.lead">Mi proyecto final de la Tecnicatura: un asistente que unificó las consultas de la web y de WhatsApp, respondió con Dialogflow y guardó el feedback para mejorar el modelo.</p>
 
@@ -1325,6 +1441,22 @@
       <a href="#top" data-i18n="footer.top">Volver arriba</a>
     </div>
   </footer>
+
+
+  <dialog class="lightbox" id="lightbox" aria-label="Capturas reales" data-i18n-label="shots.real.title">
+    <button class="lightbox__close" type="button" data-i18n-label="shots.real.close" aria-label="Cerrar">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-i18n-label="shots.real.prev" aria-label="Captura anterior">
+      <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 5 7.5 10l5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption" aria-live="polite"></figcaption>
+      <span class="lightbox__counter" aria-hidden="true"></span>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-i18n-label="shots.real.next" aria-label="Captura siguiente">
+      <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </dialog>
 
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/app.js"></script>
