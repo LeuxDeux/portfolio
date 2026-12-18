@@ -210,6 +210,12 @@
     "shots.real.utn.1": "Public news",
     "shots.real.utn.2": "Admin panel",
     "shots.real.utn.3": "News editor",
+    "shots.real.acd.1": "New draw: minutes data",
+    "shots.real.acd.2": "Topics and candidates",
+    "shots.real.acd.3": "Final result and audit trail",
+    "shots.real.acd.4": "Participating topics and PDF minutes",
+    "shots.real.acd.5": "Generated draw minutes (PDF)",
+    "shots.real.acd.6": "Public draw verification",
 
     "footer.top": "Back to top"
   };
